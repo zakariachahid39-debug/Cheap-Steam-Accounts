@@ -1,0 +1,16 @@
+.wrap{max-width:1600px;margin:auto;padding:0 2.1%}.categories{display:flex;gap:13px;padding:13px 0 18px;overflow:auto}.cat{border:1px solid #30363d;border-radius:14px;background:#111317;color:#f3f4f5;min-width:130px;padding:13px 18px;text-align:center;white-space:nowrap;cursor:pointer}.cat.active{background:var(--green);color:#071006;border-color:var(--green);font-weight:900}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 365px;gap:25px}.heading{display:flex;align-items:center;gap:20px;margin:7px 0 13px}.heading h2{font-size:30px;font-style:italic;margin:0;white-space:nowrap}.rule{height:2px;background:linear-gradient(90deg,var(--green),transparent);flex:1}.see{color:var(--green);font-weight:800;white-space:nowrap;background:none;border:0;cursor:pointer;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}.game{background:#101315;border:1px solid #30373b;border-radius:16px;padding:6px;overflow:hidden;box-shadow:0 8px 25px #0008;display:flex;flex-direction:column}
+.cover{height:172px;position:relative;overflow:hidden;border-radius:11px;background:linear-gradient(135deg,#152014,#1a1226)}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .25s ease}
+.game:hover .cover img{transform:scale(1.04)}
+.badge{position:absolute;right:6px;top:6px;background:#0b2d0c;border:1px solid var(--green);color:var(--green);font-weight:1000;padding:4px 10px;border-radius:20px;font-size:12px}
+.title-game{font-size:13px;font-weight:700;color:#eef3ef;padding:8px 6px 0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prices{padding:6px 8px 4px;display:flex;justify-content:center;gap:10px;align-items:center}.old{color:#858b8e;text-decoration:line-through;font-size:13px}.new{font-size:20px;color:var(--green);font-weight:1000}
+.actions{display:grid;gap:6px;margin-top:auto;padding:4px}
+.buy{display:block;text-align:center;padding:9px 8px;border-radius:10px;font-weight:900;font-size:12.5px;transition:filter .15s ease,transform .15s ease}
+.buy.wa{background:var(--green);color:#081006}
+.buy.ig{background:#16111e;color:#ff8bc6;border:1px solid rgba(255,22,136,.55)}
+.buy:hover,.browse:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.pager{display:flex;justify-content:center;align-items:center;gap:12px;margin:20px 0 8px;flex-wrap:wrap}
+.pager-info{color:#a9b2b5;font-size:14px;font-weight:700}
